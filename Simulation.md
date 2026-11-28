@@ -13,9 +13,9 @@ The economy simulator lives in `sim/`; numbers are in `data/economy.yaml` (econo
 Defined in `data/policies.yaml`; none may read hidden future state except greedy-optimal.
 - **Careful:** 6-7 paid hours on weekdays, no weekend work, meets pet and relationship needs, rarely cuts sleep, skips the book when behind.
 - **Book-heavy:** fewer paid hours (4-5 per weekday), more book hours; commits to the book at a risk to money.
-- **Grinder:** works a lot of paid hours.
-- **Careless:** neglects the daily needs.
-- **Greedy-optimal:** search-based; reads the run's future offers. It is a labeled upper bound, not a realistic player.
+- **Grinder:** 9-10 paid hours on weekdays plus most of the weekend; no book work to speak of.
+- **Careless:** 5-6 paid hours on weekdays, no extra hours; see \`data/policies.yaml\` for how it handles the pet, her and sleep.
+- **Greedy-optimal:** search-based; simulates several hour plans per seed and keeps the run with the best end money. It reads the run's future offers, so it is a labeled upper bound, not a realistic player.
 
 ## Headline results (round 2, 2,000 seeds per policy)
 - Tuned values: starting cash $1,900, book H = 67.5 h, CAT tool $55/week. The main variant meets 16 of 31 acceptance targets.

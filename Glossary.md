@@ -9,7 +9,7 @@ Plain-language definitions. Sources: `design/STORY_CONCEPT_V2.md`, `design/SIM_B
 - **Lifelines:** ways out of a cash crisis: borrowing from her, an early payment, late rent.
 - **Crisis:** a moment when cash can't cover what is due, which is when a lifeline is used.
 - **Receivables:** money owed to her for finished work that hasn't been paid yet; payment terms mean cash arrives days after delivery (`SIM_BASELINE.md` §3.5).
-- **End value:** end-of-run money value = cash + 0.9 x outstanding receivables - debts (`SIM_BASELINE.md` §6). "Finances good" = no debt and end value of at least \$1,500.
+- **End value:** end-of-run money value = cash + 0.9 x outstanding receivables - debts (`SIM_BASELINE.md` §6). "Finances good" = no debt and end value of at least $1,500.
 - **Convergence week:** week 5 (days 29-35), when the four story lines peak together.
 - **The parents' ending:** if a loan from her isn't repaid in time (7 days on Normal), her parents step in and the run ends. Warm, not a punishment.
 - **The five goals:** keep the pet, a good relationship with her, the book finished, low or medium stress, a good financial situation. Their combination decides the ending.
