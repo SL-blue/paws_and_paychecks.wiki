@@ -14,7 +14,7 @@ Defined in `data/policies.yaml`; none may read hidden future state except greedy
 - **Careful:** 6-7 paid hours on weekdays, no weekend work, meets pet and relationship needs, rarely cuts sleep, skips the book when behind.
 - **Book-heavy:** fewer paid hours (4-5 per weekday), more book hours; commits to the book at a risk to money.
 - **Grinder:** 9-10 paid hours on weekdays plus most of the weekend; no book work to speak of.
-- **Careless:** 5-6 paid hours on weekdays, no extra hours; see \`data/policies.yaml\` for how it handles the pet, her and sleep.
+- **Careless:** 5-6 paid hours on weekdays; accepts offers at random, ignoring the schedule; meets the pet's and her needs only by chance.
 - **Greedy-optimal:** search-based; simulates several hour plans per seed and keeps the run with the best end money. It reads the run's future offers, so it is a labeled upper bound, not a realistic player.
 
 ## Headline results (round 2, 2,000 seeds per policy)
